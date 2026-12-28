@@ -1,0 +1,54 @@
+[
+  {
+    "folder": "test-harness",
+    "original": "local: Windows laptop / 2026-11-15 Codex work/win-test",
+    "commit": "not-a-git-source",
+    "commit_date": "2026-11-15",
+    "files": [
+      {
+        "path": "check-client.c",
+        "sha256_source": "3517048146d5037a853e6ec4af0821428d021e76824398402e8c9bbb3717167d"
+      },
+      {
+        "path": "check-server.c",
+        "sha256_source": "a9c69bc23c02a0ca9525aa24e30112683419a83e468c9be9b5ed211ac95fc4e8"
+      },
+      {
+        "path": "posix-test.h",
+        "sha256_source": "91ba94cd4a13765cf2c877e2f3c855935884bd49aac788be585399e97a99c4e6"
+      },
+      {
+        "path": "unistd.h",
+        "sha256_source": "c4091ddaf3c2c53c52f3eb76a728d819af876dcac729509d1b1c071f663315dd"
+      },
+      {
+        "path": "arpa/inet.h",
+        "sha256_source": "c4091ddaf3c2c53c52f3eb76a728d819af876dcac729509d1b1c071f663315dd"
+      },
+      {
+        "path": "sys/socket.h",
+        "sha256_source": "c4091ddaf3c2c53c52f3eb76a728d819af876dcac729509d1b1c071f663315dd"
+      },
+      {
+        "path": "sys/select.h",
+        "sha256_source": "c4091ddaf3c2c53c52f3eb76a728d819af876dcac729509d1b1c071f663315dd"
+      },
+      {
+        "path": "run-test.py",
+        "sha256_source": "90001385fc91a4dc64ee90a9b8a7fa0f1b977b75a988e1085c066da25258b149"
+      },
+      {
+        "path": "build.cmd",
+        "sha256_source": "d56f6fe4a95d2218c633165d0c4a222e423e202021f9dff46259804b5e2da2cb"
+      },
+      {
+        "path": "check.cmd",
+        "sha256_source": "149f3c0044d13225188128a7894f70aa86402a71c8dd27cdf44e61ae975b85ae"
+      },
+      {
+        "path": "check-reviewed.cmd",
+        "sha256_source": "d8d094be44ff956a105318b3e1342703b6c2ba5c53ac8f3748808448ef410910"
+      }
+    ]
+  }
+]

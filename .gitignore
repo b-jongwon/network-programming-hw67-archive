@@ -1,0 +1,7 @@
+*.exe
+*.obj
+*.log
+*.err
+.env
+__pycache__/
+rfc1180.txt
