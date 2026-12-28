@@ -50,5 +50,85 @@
         "sha256_source": "d8d094be44ff956a105318b3e1342703b6c2ba5c53ac8f3748808448ef410910"
       }
     ]
+  },
+  {
+    "folder": "midterm-practice",
+    "original": "local: Windows laptop / 2026-10-20 network programming study code ZIP",
+    "commit": "not-a-git-source",
+    "commit_date": "2026-10-20",
+    "files": [
+      {
+        "path": "letters_client.c",
+        "sha256_source": "c291fe96645ed75a38e54bd0366c326ed43243de67b7b34f6f457f7ff8f13bce"
+      },
+      {
+        "path": "letters_server.c",
+        "sha256_source": "5036b4311fe6c6b01ea480ac52d5b7debd0ce1b6b50a5ffb32127a6774756b11"
+      },
+      {
+        "path": "letters.h",
+        "sha256_source": "1fe48ff3d55b0405b0e78040f69f4cac4047f4f729cde405a2580991924c1066"
+      },
+      {
+        "path": "message.txt",
+        "sha256_source": "980948c164aabbea6a8682c8df55f7383bd4f82b28096f7f1dffdd6f5da8f347"
+      },
+      {
+        "path": "net.h",
+        "sha256_source": "71bba50af1738007371371f1cf2a3b29df0503b1ca151aa53eda029e62e2ee8b"
+      },
+      {
+        "path": "numbers_client.c",
+        "sha256_source": "9634168e12b5e5a2e1a9a43c34d1f1b3ee10174f07c37a18dc7ba5f3d2c721f8"
+      },
+      {
+        "path": "numbers_server.c",
+        "sha256_source": "3d3c5ecf657d41e03c8397f5a6697adbbec91fd6e303e841200f71405714fb31"
+      },
+      {
+        "path": "numbers.h",
+        "sha256_source": "dd38baf092e4117f3f6d573049fb5ce129211030d5be3f85a77315a054af22cc"
+      },
+      {
+        "path": "ping_client.c",
+        "sha256_source": "936d6c0c2f862e17bfe6c21636e63a7de1a0789a2cdb9b3729ca5cc0b06fb212"
+      },
+      {
+        "path": "ping_server.c",
+        "sha256_source": "825aa7f2f4a2088618cf9e0bbb00c9b74d735ed909d01f9ce5c289938a4af373"
+      },
+      {
+        "path": "ping.h",
+        "sha256_source": "603471ae06184973fe44f2257e0290b95482bc29db7d2fe33d6fdf51cb79c26f"
+      },
+      {
+        "path": "README.txt",
+        "sha256_source": "bb8cf4067a29ba7efb7fe8ac67a16e7ea557f9840cfff512742ce9b82f450196"
+      },
+      {
+        "path": "reassemble_client.c",
+        "sha256_source": "d4190d1d14535f0dfa127598978c91d4a15745b0fa3dac710ca390055c6bec6a"
+      },
+      {
+        "path": "reassemble_server.c",
+        "sha256_source": "0cb3770845255bb827be07d56b4f59f842e86b02a0f63d141360c3da4799f368"
+      },
+      {
+        "path": "reassemble.h",
+        "sha256_source": "b2f4455ab0ad427fd789e50af206b7b528ac9eb800eb01ebf190d24e49fda4bb"
+      },
+      {
+        "path": "viewer_client.c",
+        "sha256_source": "2ac022487cc85e55f2fc0c6f8cc0becec7eff850f8fcf596c2ebdd1d70bb6703"
+      },
+      {
+        "path": "viewer_server.c",
+        "sha256_source": "ebc0ce2fd907038a3abf543079c700dbddb8e7318099433ee402c2a2012c2794"
+      },
+      {
+        "path": "viewer.h",
+        "sha256_source": "f410e5f7d2af4a2a76537094ed48b8ab26fdcd734e30e13bf99a66dcd4ba687c"
+      }
+    ]
   }
 ]
