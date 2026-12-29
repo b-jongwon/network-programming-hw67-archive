@@ -1,0 +1,12 @@
+2026-12-29 / Ubuntu 24.04 / GCC 13.3
+-fsyntax-only PASS 9/9
+0 bytes: 0 reads / 0 forwards, 2 receivers matched, 4 exit codes zero
+2048 bytes: 2 reads / 4 forwards, 2 receivers matched, 4 exit codes zero
+Receiver ending: ['[Rx] TERMINATE', 'Socket close: 3']
+Receiver ending: ['[Rx] TERMINATE', 'Socket close: 3']
+Sender ending: ['File Close: 4', 'Socket close: 3', 'Exit Client']
+63924 bytes, 63 reads, 126 forwarding lines, both receivers match, all exits 0, elapsed 62.5s
+closed client: 6
+[Tx] TERMINATE to [4]
+[Tx] TERMINATE to [5]
+Server Close

@@ -130,5 +130,11 @@
         "sha256_source": "f410e5f7d2af4a2a76537094ed48b8ab26fdcd734e30e13bf99a66dcd4ba687c"
       }
     ]
+  },
+  {
+    "source": "desktop review",
+    "activity": "ACT-014",
+    "date": "2026-12-29",
+    "see": "DESKTOP_SOURCES.json"
   }
 ]
